@@ -3,6 +3,7 @@ Allow: /
 
 # 아래는 각 회사 공식 문서에서 이름을 확인한 크롤러입니다 (2026-09-01 확인).
 User-agent: Yeti
+Allow: /
 Disallow: /club/dapsimni-miracle-night/
 Disallow: /og-g/
 
