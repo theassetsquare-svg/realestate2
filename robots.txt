@@ -1,4 +1,4 @@
-User-agent: Yeti
+User-Agent: Yeti
 Disallow: /club/dapsimni-miracle-night/
 Disallow: /og-g/
 
