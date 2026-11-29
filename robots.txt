@@ -2,6 +2,17 @@ User-Agent: Yeti
 Disallow: /club/dapsimni-miracle-night/
 Disallow: /og-g/
 
+User-Agent: NaverBot
+Disallow: /club/dapsimni-miracle-night/
+Disallow: /og-g/
+
+User-Agent: Naverbot
+Disallow: /club/dapsimni-miracle-night/
+Disallow: /og-g/
+
+User-agent: *
+Allow: /
+
 User-agent: Googlebot
 Allow: /
 
