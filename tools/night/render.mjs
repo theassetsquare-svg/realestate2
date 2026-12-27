@@ -20,7 +20,7 @@ export const AD = {
   창원룰루랄라나이트: { nick: '미제휴', phone: '연락처 삭제(미제휴)' },
   불광동호박나이트: { nick: null, phone: null },
   청담나이트: { nick: '펩시맨', phone: '010-5655-4866' },
-  대전세븐나이트: { nick: '영탁', phone: '010-7770-0869' },
+  대전세븐나이트: { nick: null, phone: null },
   답십리미라클나이트: { nick: null, phone: null },
   부산아시아드나이트: { nick: null, phone: null },
 };

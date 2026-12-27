@@ -910,43 +910,6 @@
    }
   }
  },
- "31.png": {
-  "file": "31.png",
-  "url": "https://m.nolcool.com/og/31.png",
-  "venue": "대전세븐나이트",
-  "drawn": [
-   "대전세븐나이트",
-   "영탁",
-   "010-7770-0869",
-   "광고문의 카톡 besta12"
-  ],
-  "width": 1200,
-  "height": 1200,
-  "bytes": 25860,
-  "hero": "phone",
-  "rows": {
-   "name": {
-    "w": 653,
-    "h": 97,
-    "pct": 0.6
-   },
-   "nick": {
-    "w": 566,
-    "h": 300,
-    "pct": 0.52
-   },
-   "phone": {
-    "w": 1023,
-    "h": 98,
-    "pct": 0.94
-   },
-   "ad": {
-    "w": 598,
-    "h": 57,
-    "pct": 0.55
-   }
-  }
- },
  "32.png": {
   "file": "32.png",
   "url": "https://m.nolcool.com/og/32.png",
